@@ -1,0 +1,29 @@
+# Introduction
+
+This is a simple tutorial to know how to use 3D Design Software (CAD).
+
+# Installation
+
+To install Fusion360, just follow this link: [Fusion360 installation](https://www.autodesk.com/products/fusion-360/students-teachers-educators)
+
+# First Steps
+
+* **make a paper version**: 
+before working on Fusion360 you need to start with a paper version of you design.
+
+* **Check Internet before**:
+always check on Internet if it has already been done before encoding a new part.
+
+* **Check twice the dimensions of each parts**:
+Don't make mistake, each parts are different and need precision to work with other parts.
+It's really important to check the dimensions. Be careful!
+
+
+# [Sketch](https://github.com/iutlongwy/3D_design/wiki/sketch)
+How to make your first sketch.
+
+# [Extrude](https://github.com/iutlongwy/3D_design/wiki/sketch)
+Start from a sketch and make a 3D model.
+
+# [3D Printing](https://github.com/iutlongwy/3D_design/wiki/3d_printing)
+All the base to print your design.
