@@ -27,3 +27,8 @@ Start from a sketch and make a 3D model.
 
 # [3D Printing](https://github.com/iutlongwy/3D_design/wiki/3d_printing)
 All the base to print your design.
+
+# [TP #1](https://github.com/iutlongwy/3D_design/wiki/TP1)
+Apply all your knowledge in this first TP: Make a Cherry key case for desktop !
+
+![](https://github.com/iutlongwy/3D_design/blob/master/docs/images/Key%20Switch%20Case.jpg)
