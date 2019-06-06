@@ -19,10 +19,10 @@ Don't make mistake, each parts are different and need precision to work with oth
 It's really important to check the dimensions. Be careful!
 
 
-# [Sketch](https://github.com/iutlongwy/3D_design/wiki/sketch)
+# [Sketch and Import](https://github.com/iutlongwy/3D_design/wiki/sketch-and-import)
 How to make your first sketch.
 
-# [Extrude](https://github.com/iutlongwy/3D_design/wiki/sketch)
+# [Extrude](https://github.com/iutlongwy/3D_design/wiki/extrude)
 Start from a sketch and make a 3D model.
 
 # [3D Printing](https://github.com/iutlongwy/3D_design/wiki/3d_printing)
