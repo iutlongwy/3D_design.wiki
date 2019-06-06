@@ -1,5 +1,5 @@
 # Cherry-Key Case for Desktop
-This a example of the design.
+_This is a example of the design._
 
 ![](https://github.com/iutlongwy/3D_design/blob/master/docs/images/KEY_SWITCH_DRAWING.jpg)
 
