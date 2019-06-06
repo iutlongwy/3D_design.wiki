@@ -26,7 +26,7 @@ How to make your first sketch.
 Start from a sketch and make a 3D model.
 
 # [3D Printing](https://github.com/iutlongwy/3D_design/wiki/3d_printing)
-All the base to print your design.
+All the base to print your design. Coming Soon !
 
 # [TP #1](https://github.com/iutlongwy/3D_design/wiki/TP1)
 Apply all your knowledge in this first TP: Make a Cherry key case for desktop !
