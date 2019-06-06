@@ -42,7 +42,7 @@
 
 ## click on the PCB and select Create, project , include 3D geometry and click on the PCB:
 
-![click on PCB](https://github.com/iutlongwy/3D_design/blob/master/docs/images/click%20on%20pcb.jpg)]
+![click on PCB](https://github.com/iutlongwy/3D_design/blob/master/docs/images/click%20on%20pcb.jpg)
 
 ## **Now you can create all you want freely**
 
