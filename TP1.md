@@ -11,6 +11,6 @@ _This is a example of the design._
 * Make offset for clearance.
 * Extrude the parts of the sketch and repeat the previous steps.
 
-**At the end of the four hours you have to send a report file with all your steps and a Fusion360 file.**
+**At the end of the four hours you will send a report file with all your steps and a Fusion360 file.**
 
 **You can found the email address at the bottom of this page.**
