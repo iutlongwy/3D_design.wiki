@@ -1,26 +1,26 @@
 # Create a sketch
 
-On your new project click on "Create Sketch":
+## On your new project click on "Create Sketch":
 
 ![Create Sketch](https://github.com/iutlongwy/3D_design/blob/master/docs/images/create%20sketch.jpg)
 
-And then select a plane:
+## And then select a plane:
 
 ![Select Plane](https://github.com/iutlongwy/3D_design/blob/master/docs/images/select%20a%20plane.jpg)
 
-After that you have access to tools for sketch:
+## After that you have access to tools for sketch:
 
 ![sketch tools](https://github.com/iutlongwy/3D_design/blob/master/docs/images/sketch%20tools.jpg)
 
 # Save Project
 
-Now you need to save your project, give it a simple name.
+## Now you need to save your project, give it a simple name.
 
 ![save project](https://github.com/iutlongwy/3D_design/blob/master/docs/images/save%20project.jpg)
 
 # Upload STEP Model
 
-to upload your STEP file, click on UPLOAD:
+## to upload your STEP file, click on UPLOAD:
 
 ![upload](https://github.com/iutlongwy/3D_design/blob/master/docs/images/upload%20files.jpg)
 
@@ -30,7 +30,7 @@ to upload your STEP file, click on UPLOAD:
 
 # Import Model
 
-Import your model with the technique of "drag and drop" :
+## Import your model with the technique of "drag and drop" :
 
 ![drag and drop](https://github.com/iutlongwy/3D_design/blob/master/docs/images/drag%20and%20drop.jpg)
 
