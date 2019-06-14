@@ -6,6 +6,10 @@ This is a simple tutorial to know how to use 3D Design Software (CAD).
 
 To install Fusion360, just follow this link: [Fusion360 installation](https://www.autodesk.com/products/fusion-360/students-teachers-educators)
 
+# UI
+
+https://docs.google.com/document/d/1LTeZBVdzKKsgmYCLSQwO0gbps4H4NxgGqSn303xM1Pc/edit
+
 # First Steps
 
 * **make a paper version**: 
